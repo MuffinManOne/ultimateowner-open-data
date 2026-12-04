@@ -1,0 +1,15 @@
+{
+  "title": "Online Casino Ownership and Gambling Fines 2026",
+  "id": "REPLACE-WITH-YOUR-KAGGLE-USERNAME/online-casino-ownership-gambling-fines-2026",
+  "subtitle": "894 owner groups, 2,674 brands, 417 regulator actions, sourced",
+  "description": "Who owns online casinos and betting sites, white-label platforms, and regulator fines, each with an official source. Source and live data: https://ultimateowner.org/data-api (CC BY 4.0). See README.md for columns and method.",
+  "licenses": [{ "name": "CC-BY-4.0" }],
+  "keywords": ["gambling", "business", "law", "finance"],
+  "resources": [
+    { "path": "data/casino-owners-2026.csv", "description": "One row per top owner group" },
+    { "path": "data/gambling-fines-all.csv", "description": "All regulator actions, all years" },
+    { "path": "data/gambling-fines-2026.csv", "description": "Money fines of 2026" },
+    { "path": "data/white-label-platforms.csv", "description": "White-label platform companies" },
+    { "path": "data/ultimateowner-sample.csv", "description": "30-brand sample" }
+  ]
+}

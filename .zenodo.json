@@ -1,0 +1,45 @@
+{
+  "title": "Online casino ownership, white-label platforms and gambling fines (UltimateOwner, November 2026)",
+  "upload_type": "dataset",
+  "description": "<p>Who owns online casinos and betting sites, which companies run white-label sites for other brands, and which regulators fined them. 894 owner groups behind 2,674 brand units; 417 regulator actions with official sources (55 money fines in 2026); 15 white-label platform companies running 268 sites. Every fact has a source: licence registers, company filings, regulator notices or the brands' own terms.</p><p>Live, updated data: <a href=\"https://ultimateowner.org/data-api\">https://ultimateowner.org/data-api</a>. Method: <a href=\"https://ultimateowner.org/about#method\">https://ultimateowner.org/about#method</a>.</p>",
+  "creators": [
+    {
+      "name": "Maal, Mikk",
+      "affiliation": "UltimateOwner"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "2026.12",
+  "publication_date": "2026-12-04",
+  "keywords": [
+    "online gambling",
+    "casino ownership",
+    "white label casino",
+    "gambling regulation",
+    "regulatory fines",
+    "beneficial ownership"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://ultimateowner.org/data-api",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://ultimateowner.org/blog/who-owns-online-casinos",
+      "relation": "isReferencedBy",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "https://ultimateowner.org/casinos/fines/biggest",
+      "relation": "isReferencedBy",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "https://ultimateowner.org/mcp-server",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "Online casino ownership, white-label platforms and gambling fines"
+type: dataset
+authors:
+  - name: "UltimateOwner"
+    website: "https://ultimateowner.org"
+  - family-names: "Maal"
+    given-names: "Mikk"
+    affiliation: "UltimateOwner"
+date-released: 2026-12-04
+version: "2026.12"
+license: CC-BY-4.0
+url: "https://ultimateowner.org/data-api"
+repository-code: "https://ultimateowner.org"
+keywords: [online gambling, casino ownership, white label casino, gambling regulation, regulatory fines, beneficial ownership]

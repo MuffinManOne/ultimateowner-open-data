@@ -1,5 +1,9 @@
 # UltimateOwner open data: online casino ownership, white-label platforms and gambling fines (December 2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24833930.svg)](https://doi.org/10.5281/zenodo.24833930)
+
+Cite as: Maal, M. (2026). *Online casino ownership, white-label platforms and gambling fines* (UltimateOwner, version 2026.12) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24833930
+
 Who owns online casinos and betting sites, which companies run white-label sites for other brands, and which regulators fined them. Every fact comes from a licence register, a company filing, a regulator notice or the brand's own terms, with the source URL in the data.
 
 Published by **UltimateOwner** — https://ultimateowner.org · Editor: Mikk Maal · Contact: hello@ultimateowner.org

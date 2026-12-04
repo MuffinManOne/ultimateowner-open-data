@@ -1,4 +1,4 @@
-# UltimateOwner open data: online casino ownership, white-label platforms and gambling fines (November 2026)
+# UltimateOwner open data: online casino ownership, white-label platforms and gambling fines (December 2026)
 
 Who owns online casinos and betting sites, which companies run white-label sites for other brands, and which regulators fined them. Every fact comes from a licence register, a company filing, a regulator notice or the brand's own terms, with the source URL in the data.
 
